@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet the roles of our doctors, practice manager, nurses, reception and dispensary staff.">
+    <title>Our team | Three Trees Medical</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner shell">
+        <a href="index.html" class="brand brand-artwork" aria-label="Three Trees Medical, home">
+          <img
+            src="assets/three-trees-medical-logo-transparent.png"
+            alt="Three Trees Medical — Caring today. For a healthier tomorrow."
+            width="1774"
+            height="887">
+        </a>
+        <div class="header-actions">
+          <a href="contact.html" class="btn btn-lime header-contact-link">Contact</a>
+          <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" type="button">Menu 
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <div class="shell nav-inner">
+          <a href="index.html">Home</a>
+          <a href="services.html">Our services</a>
+          <a href="on-site.html">Tests &amp; dispensary</a>
+          <a href="centre.html">In the centre</a>
+          <a href="team.html" aria-current="page" class="current">Our team</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="shell page-intro">
+        <h1>Meet our team</h1>
+        <p>Choose a department, then select a team member to see their profile. All names, staff counts, photos and biographies here are illustrative placeholders.</p>
+      </section>
+      <section class="shell content-section team-layout">
+        <div class="team-visual-slot">
+          <article class="team-visual" id="team-profile" aria-label="Selected staff profile">
+            <div class="team-photo">
+              <img id="profile-photo" src="assets/reception.webp" alt="Illustrative reception space">
+            </div>
+            <div id="profile-copy" class="profile-copy" aria-live="polite">
+              <p class="profile-kicker" id="profile-kicker">Our team</p>
+              <h2 id="profile-name">Get to know the team</h2>
+              <p class="profile-role" id="profile-role" hidden></p>
+              <p id="profile-bio">Open a department and choose a team member to view their profile.</p>
+              <p class="profile-details" id="profile-details" hidden></p>
+            </div>
+          </article>
+        </div>
+        <div class="team-list" aria-label="Staff departments">
+          <details class="team-department" name="staff-departments" id="department-0">
+            <summary>
+              <span>
+                <span class="department-name">Doctors</span>
+                <span class="department-description">Medical consultations, assessment and ongoing care.</span>
+              </span>
+              <span class="department-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="staff-members">
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Dr. Maya Patel"
+                data-role="Doctor"
+                data-photo="staff-doctor-1.webp"
+                data-bio="Example biography: general consultations, preventative care and follow-up appointments."
+                data-details="Qualifications and professional registration: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-doctor-1.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Dr. Maya Patel</strong>
+                  <span>Doctor</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Dr. Daniel Morgan"
+                data-role="Doctor"
+                data-photo="staff-doctor-2.webp"
+                data-bio="Example biography: medical assessment and ongoing care for patients and families."
+                data-details="Qualifications and professional registration: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-doctor-2.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Dr. Daniel Morgan</strong>
+                  <span>Doctor</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Dr. Lindi Ndlovu"
+                data-role="Doctor"
+                data-photo="staff-doctor-3.webp"
+                data-bio="Example biography: general medical consultations and routine health checks."
+                data-details="Qualifications and professional registration: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-doctor-3.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Dr. Lindi Ndlovu</strong>
+                  <span>Doctor</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <div class="mobile-profile-slot"></div>
+            </div>
+          </details>
+          <details class="team-department" name="staff-departments" id="department-1">
+            <summary>
+              <span>
+                <span class="department-name">Practice manager</span>
+                <span class="department-description">The day-to-day running and coordination of the practice.</span>
+              </span>
+              <span class="department-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="staff-members">
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Sarah Bennett"
+                data-role="Practice manager"
+                data-photo="staff-manager.webp"
+                data-bio="Example biography: coordinates practice operations and supports the staff team."
+                data-details="Experience and background: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-manager.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Sarah Bennett</strong>
+                  <span>Practice manager</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <div class="mobile-profile-slot"></div>
+            </div>
+          </details>
+          <details class="team-department" name="staff-departments" id="department-2">
+            <summary>
+              <span>
+                <span class="department-name">Nursing staff</span>
+                <span class="department-description">Nursing care and support for clinical visits.</span>
+              </span>
+              <span class="department-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="staff-members">
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Thandi Dlamini"
+                data-role="Nursing staff"
+                data-photo="staff-nurse-1.webp"
+                data-bio="Example biography: supports clinical appointments, routine checks and patient care."
+                data-details="Qualifications and registration: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-nurse-1.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Thandi Dlamini</strong>
+                  <span>Nursing staff</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Arun Pillay"
+                data-role="Nursing staff"
+                data-photo="staff-nurse-2.webp"
+                data-bio="Example biography: assists with nursing care and the day-to-day clinical service."
+                data-details="Qualifications and registration: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-nurse-2.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Arun Pillay</strong>
+                  <span>Nursing staff</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <div class="mobile-profile-slot"></div>
+            </div>
+          </details>
+          <details class="team-department" name="staff-departments" id="department-3">
+            <summary>
+              <span>
+                <span class="department-name">Reception</span>
+                <span class="department-description">Appointment enquiries and help navigating the medical centre.</span>
+              </span>
+              <span class="department-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="staff-members">
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Jamie Adams"
+                data-role="Reception"
+                data-photo="staff-reception-1.webp"
+                data-bio="Example biography: helps patients with appointments, enquiries and practical information."
+                data-details="Team profile: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-reception-1.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Jamie Adams</strong>
+                  <span>Reception</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Nandi Jacobs"
+                data-role="Reception"
+                data-photo="staff-reception-2.webp"
+                data-bio="Example biography: welcomes visitors and helps direct enquiries to the appropriate team."
+                data-details="Team profile: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-reception-2.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Nandi Jacobs</strong>
+                  <span>Reception</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <div class="mobile-profile-slot"></div>
+            </div>
+          </details>
+          <details class="team-department" name="staff-departments" id="department-4">
+            <summary>
+              <span>
+                <span class="department-name">Dispensary staff</span>
+                <span class="department-description">Assistance with enquiries about medication and the dispensary.</span>
+              </span>
+              <span class="department-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="staff-members">
+              <button
+                type="button"
+                class="staff-option"
+                data-name="Nisha Reddy"
+                data-role="Dispensary staff"
+                data-photo="staff-dispensary.webp"
+                data-bio="Example biography: assists with dispensary enquiries and collection arrangements."
+                data-details="Qualifications and background: to be confirmed."
+                aria-pressed="false"
+                aria-controls="team-profile">
+                <span class="staff-thumb">
+                  <img src="assets/staff-dispensary.webp" alt="" loading="lazy">
+                </span>
+                <span class="staff-name">
+                  <strong>Nisha Reddy</strong>
+                  <span>Dispensary staff</span>
+                </span>
+                <span class="select-label">View profile</span>
+              </button>
+              <div class="mobile-profile-slot"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section class="shell">
+        <div class="cta">
+          <div>
+            <h2>Not sure who to speak to?</h2>
+            <p>Start with reception for help directing your enquiry.</p>
+          </div>
+          <a href="contact.html" class="btn btn-lime">View contact details</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="shell footer-main">
+        <div>
+          <a href="index.html" class="brand brand-artwork" aria-label="Three Trees Medical, home">
+            <img
+              src="assets/three-trees-medical-logo-transparent.png"
+              alt="Three Trees Medical — Caring today. For a healthier tomorrow."
+              width="1774"
+              height="887">
+          </a>
+          <p>Contact the medical centre for appointment and service enquiries.</p>
+        </div>
+        <div class="footer-contact">
+          <div class="footer-contact-info">
+            <h3>Contact us</h3>
+            <p>
+              <strong>Telephone:</strong>
+              <span class="pending">To be confirmed</span>
+            </p>
+            <p>
+              <strong>Address:</strong>
+              <span class="pending">To be confirmed</span>
+            </p>
+          </div>
+          <a href="contact.html" class="btn btn-lime footer-contact-link">Contact details</a>
+        </div>
+      </div>
+      <nav class="shell footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Our services</a>
+        <a href="on-site.html">Tests &amp; dispensary</a>
+        <a href="centre.html">In the centre</a>
+        <a href="team.html" aria-current="page" class="current">Our team</a>
+      </nav>
+      <div class="shell footer-bottom">
+        <span>Three Trees Medical</span>
+        <span>Photography is illustrative.</span>
+      </div>
+    </footer>
+  </body>
+</html>

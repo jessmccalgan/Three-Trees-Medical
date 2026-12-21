@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Consultations, baby clinic, vaccinations, well women checks, minor procedures, skin checks, IV vitamin drips, metabolic clinic and upcoming PBM therapy.">
+    <title>Our services | Three Trees Medical</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner shell">
+        <a href="index.html" class="brand brand-artwork" aria-label="Three Trees Medical, home">
+          <img
+            src="assets/three-trees-medical-logo-transparent.png"
+            alt="Three Trees Medical — Caring today. For a healthier tomorrow."
+            width="1774"
+            height="887">
+        </a>
+        <div class="header-actions">
+          <a href="contact.html" class="btn btn-lime header-contact-link">Contact</a>
+          <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" type="button">Menu 
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <div class="shell nav-inner">
+          <a href="index.html">Home</a>
+          <a href="services.html" aria-current="page" class="current">Our services</a>
+          <a href="on-site.html">Tests &amp; dispensary</a>
+          <a href="centre.html">In the centre</a>
+          <a href="team.html">Our team</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="shell page-intro">
+        <h1>Our medical services</h1>
+        <p>Browse the services offered at the medical centre. Select “About this service” for more information.</p>
+      </section>
+      <section class="shell content-section">
+        <div class="service-tools" hidden id="service-tools">
+          <label for="service-search">Find a service</label>
+          <div class="search-row">
+            <input id="service-search" type="search" placeholder="Search, e.g. skin checks">
+            <button class="btn btn-light" id="clear-search" type="button">Show all services</button>
+          </div>
+          <p id="result-status" aria-live="polite"></p>
+        </div>
+        <div class="care-grid" id="service-grid">
+          <article
+            class="care-card"
+            id="consultations"
+            data-search="Consultations General check-ups, illness and follow-up visits. See a doctor to discuss a health concern, have a general check-up or follow up on a previous visit.">
+            <div class="care-img">
+              <img src="assets/hero.webp" alt="Illustration of a doctor talking with a patient" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>Consultations</h2>
+              <p>General check-ups, illness and follow-up visits.</p>
+              <details>
+                <summary aria-label="About Consultations">About this service</summary>
+                <div class="details-body">
+                  <p>See a doctor to discuss a health concern, have a general check-up or follow up on a previous visit.</p>
+                  <a class="text-link" href="contact.html?service=Consultations">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="baby-clinic"
+            data-search="Baby clinic and vaccinations Baby check-ups and vaccinations for your little one. The baby clinic provides check-ups and vaccinations. Contact reception to ask about appointment availability and which vaccination records to bring.">
+            <div class="care-img">
+              <img src="assets/baby.webp" alt="Illustration of a mother, baby and nurse" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>Baby clinic and vaccinations</h2>
+              <p>Baby check-ups and vaccinations for your little one.</p>
+              <details>
+                <summary aria-label="About Baby clinic and vaccinations">About this service</summary>
+                <div class="details-body">
+                  <p>The baby clinic provides check-ups and vaccinations. Contact reception to ask about appointment availability and which vaccination records to bring.</p>
+                  <a class="text-link" href="contact.html?service=Baby%20clinic%20and%20vaccinations">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="well-women"
+            data-search="Well women checks Routine check-ups and screening for women&#x27;s health. A visit to discuss women&#x27;s health, routine check-ups and screening. Ask the centre which checks are available and what to expect.">
+            <div class="care-img">
+              <img src="assets/women.webp" alt="Illustration of a woman talking with a clinician" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>Well women checks</h2>
+              <p>Routine check-ups and screening for women&#x27;s health.</p>
+              <details>
+                <summary aria-label="About Well women checks">About this service</summary>
+                <div class="details-body">
+                  <p>A visit to discuss women&#x27;s health, routine check-ups and screening. Ask the centre which checks are available and what to expect.</p>
+                  <a class="text-link" href="contact.html?service=Well%20women%20checks">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="minor-procedures"
+            data-search="Minor procedures Suturing, mole excision and treatment of abscesses. The centre offers minor procedures, including stitches (suturing), removal of moles and treatment of abscesses. Contact the centre to arrange an assessment and confirm the procedure.">
+            <div class="care-img">
+              <img src="assets/procedures.webp" alt="Medical instruments on a clean tray" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>Minor procedures</h2>
+              <p>Suturing, mole excision and treatment of abscesses.</p>
+              <details>
+                <summary aria-label="About Minor procedures">About this service</summary>
+                <div class="details-body">
+                  <p>The centre offers minor procedures, including stitches (suturing), removal of moles and treatment of abscesses. Contact the centre to arrange an assessment and confirm the procedure.</p>
+                  <a class="text-link" href="contact.html?service=Minor%20procedures">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="skin-checks"
+            data-search="Skin checks Assessment of moles and other skin changes. A doctor can assess moles or other changes to your skin. Enquire about a skin-check appointment and any follow-up that may be needed.">
+            <div class="care-img">
+              <img src="assets/skin.webp" alt="Illustration of a clinician examining skin" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>Skin checks</h2>
+              <p>Assessment of moles and other skin changes.</p>
+              <details>
+                <summary aria-label="About Skin checks">About this service</summary>
+                <div class="details-body">
+                  <p>A doctor can assess moles or other changes to your skin. Enquire about a skin-check appointment and any follow-up that may be needed.</p>
+                  <a class="text-link" href="contact.html?service=Skin%20checks">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="iv-drips"
+            data-search="IV vitamin drips Intravenous vitamin infusions, provided on site. The centre offers IV vitamin drips. Ask the medical team about eligibility, suitability, available options and costs before arranging treatment.">
+            <div class="care-img">
+              <img src="assets/iv.webp" alt="An IV infusion bag" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>IV vitamin drips</h2>
+              <p>Intravenous vitamin infusions, provided on site.</p>
+              <details>
+                <summary aria-label="About IV vitamin drips">About this service</summary>
+                <div class="details-body">
+                  <p>The centre offers IV vitamin drips. Ask the medical team about eligibility, suitability, available options and costs before arranging treatment.</p>
+                  <a class="text-link" href="contact.html?service=IV%20vitamin%20drips">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="metabolic-clinic"
+            data-search="Metabolic clinic Support for metabolic health, including blood sugar and weight. The metabolic clinic provides support for metabolic health. Contact the centre to learn more about the appointments and assessments available.">
+            <div class="care-img">
+              <img src="assets/metabolic.webp" alt="Illustration of a patient discussing health with a clinician" loading="lazy">
+            </div>
+            <div class="care-copy">
+              <h2>Metabolic clinic</h2>
+              <p>Support for metabolic health, including blood sugar and weight.</p>
+              <details>
+                <summary aria-label="About Metabolic clinic">About this service</summary>
+                <div class="details-body">
+                  <p>The metabolic clinic provides support for metabolic health. Contact the centre to learn more about the appointments and assessments available.</p>
+                  <a class="text-link" href="contact.html?service=Metabolic%20clinic">Contact about this service</a>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article
+            class="care-card"
+            id="pbm"
+            data-search="PBM (red light) therapy Photobiomodulation using red light. This service is planned but not yet available. More information about the treatment and launch date will be added when confirmed.">
+            <div class="care-img">
+              <img src="assets/pbm.webp" alt="Illustration of a red light therapy device" loading="lazy">
+              <span class="status-label">Coming soon</span>
+            </div>
+            <div class="care-copy">
+              <h2>PBM (red light) therapy</h2>
+              <p>Photobiomodulation using red light.</p>
+              <details>
+                <summary aria-label="About PBM (red light) therapy">About this service</summary>
+                <div class="details-body">
+                  <p>This service is planned but not yet available. More information about the treatment and launch date will be added when confirmed.</p>
+                  <a class="text-link" href="contact.html?service=PBM%20%28red%20light%29%20therapy">Ask about availability</a>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+        <div class="no-results" id="no-results" hidden>
+          <h2>No matching services</h2>
+          <p>Try a different search, or show all services.</p>
+        </div>
+        <p class="service-note">Information about each service is general. Please contact the centre about suitability, arrangements and fees.</p>
+      </section>
+      <section class="shell">
+        <div class="cta">
+          <div>
+            <h2>Questions or ready to make an appointment?</h2>
+            <p>Contact reception to ask about availability, fees and how to arrange your visit.</p>
+          </div>
+          <a href="contact.html" class="btn btn-lime">View contact details</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="shell footer-main">
+        <div>
+          <a href="index.html" class="brand brand-artwork" aria-label="Three Trees Medical, home">
+            <img
+              src="assets/three-trees-medical-logo-transparent.png"
+              alt="Three Trees Medical — Caring today. For a healthier tomorrow."
+              width="1774"
+              height="887">
+          </a>
+          <p>Contact the medical centre for appointment and service enquiries.</p>
+        </div>
+        <div class="footer-contact">
+          <div class="footer-contact-info">
+            <h3>Contact us</h3>
+            <p>
+              <strong>Telephone:</strong>
+              <span class="pending">To be confirmed</span>
+            </p>
+            <p>
+              <strong>Address:</strong>
+              <span class="pending">To be confirmed</span>
+            </p>
+          </div>
+          <a href="contact.html" class="btn btn-lime footer-contact-link">Contact details</a>
+        </div>
+      </div>
+      <nav class="shell footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html" aria-current="page" class="current">Our services</a>
+        <a href="on-site.html">Tests &amp; dispensary</a>
+        <a href="centre.html">In the centre</a>
+        <a href="team.html">Our team</a>
+      </nav>
+      <div class="shell footer-bottom">
+        <span>Three Trees Medical</span>
+        <span>Photography is illustrative.</span>
+      </div>
+    </footer>
+  </body>
+</html>
